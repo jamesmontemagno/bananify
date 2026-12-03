@@ -1,6 +1,6 @@
 # Change Log
 
-## Unreleased
+## 0.2.2
 
 - Theme native editor widgets, including the Agents window PR/checks/Autopilot popup and its tabs, instead of falling back to stock gray surfaces.
 

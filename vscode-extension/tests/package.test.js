@@ -34,7 +34,7 @@ test("manifest contributes commands, a monkey view, and optional themes", async 
     "bananify.cheer",
   ]);
   assert.equal(manifest.displayName, "Bananify for VS Code");
-  assert.equal(manifest.version, "0.2.1");
+  assert.equal(manifest.version, "0.2.2");
   assert.equal(manifest.contributes.views.bananify[0].type, "webview");
   assert.equal(manifest.contributes.views.explorer[0].id, "bananify.partyExplorer");
   assert.deepEqual(
