@@ -84,6 +84,9 @@ test("themes declare readable editor and workbench colors", async () => {
     "surface.background",
     "surface.foreground",
     "surface.border",
+    "editorWidget.background",
+    "editorWidget.foreground",
+    "editorWidget.border",
     "editor.border",
     "modernPanel.border",
     "modernSash.gripForeground",
@@ -119,6 +122,7 @@ test("themes declare readable editor and workbench colors", async () => {
   ];
   const readableFramePairs = [
     ["foreground", "surface.background"],
+    ["editorWidget.foreground", "editorWidget.background"],
     ["titleBar.activeForeground", "titleBar.activeBackground"],
     ["commandCenter.foreground", "commandCenter.background"],
     ["activityBar.foreground", "activityBar.background"],

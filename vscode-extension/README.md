@@ -44,6 +44,9 @@ All four themes are available in the Agents window in current VS Code Insiders
 builds that honor extension-declared Agents window support. Open **Preferences:
 Color Theme** in that window and select Banana Grove, Banana Cream, Midnight
 Banana, or Monkey Jungle. Installing Bananify never selects a theme for you.
+Each theme also colors native editor widgets, including the PR/checks/Autopilot
+popup and its tabs, using the theme's surface palette. These shared widget colors
+also apply to other native editor widgets that use the same VS Code theme tokens.
 The Activity Bar, Explorer party view, and status item are editor-window features;
 the Agents window does not provide those surfaces.
 
