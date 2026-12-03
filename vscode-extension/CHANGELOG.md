@@ -1,5 +1,9 @@
 # Change Log
 
+## Unreleased
+
+- Theme native editor widgets, including the Agents window PR/checks/Autopilot popup and its tabs, instead of falling back to stock gray surfaces.
+
 ## 0.2.1
 
 - Coordinate Agents window session, chat, input, and status colors across all themes.
