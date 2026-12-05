@@ -99,7 +99,7 @@ jobs:
           VSCE_PAT: ${{ secrets.VSCE_PAT || secrets.VSCE_TOKEN }}
         run: npm exec -- vsce publish --packagePath bananify-vscode.vsix --pat "$VSCE_PAT"
       - name: Create GitHub release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: vscode-extension/bananify-vscode.vsix
           fail_on_unmatched_files: true
